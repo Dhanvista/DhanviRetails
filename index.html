@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dhanvista | Website, software and mobile app development by Abhishek Kumar</title>
+<meta name="description" content="Dhanvista builds fast websites, custom business software and Android/iOS apps. Talk directly to Abhishek Kumar, New Delhi. Call or WhatsApp +91 9555613854.">
+<meta name="keywords" content="website development company in delhi, web development services delhi, website designer in delhi, custom website development india, business website design, landing page design, ecommerce website development, online store development india, responsive website design, seo friendly website, fast loading website, portfolio website design, corporate website development, wordpress alternative custom website, react developer in delhi, nextjs developer india, node js developer, freelance web developer delhi, custom software development company, software development services india, erp software development, crm software development, billing software development, invoice software for business, accounting automation software, business workflow automation, admin panel development, custom dashboard development, web scraping services, api development services, database development services, mobile app development company in delhi, android app development india, ios app development india, flutter app development, react native app development, cross platform app development, app development for startups, play store app publishing, app store publishing service, push notification setup, payment gateway integration, razorpay integration, stripe integration, whatsapp automation for business, whatsapp alert software, client portal development, website maintenance services, app maintenance and support, software developer new delhi, Abhishek Kumar developer, Dhanvista, Dhanvista software, Dhanvista web development, Dhanvista mobile app">
+<meta name="author" content="Abhishek Kumar">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#060a14">
+<meta property="og:title" content="Dhanvista | Websites, software and mobile apps">
+<meta property="og:description" content="Custom websites, business software and mobile apps built by Abhishek Kumar.">
+<meta property="og:image" content="assets/hero-poster.jpg">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060a14;--panel:#0e1526;--line:#1f2b46;--text:#e8edf8;--mute:#93a0bd;--cyan:#22d3ee;--violet:#8b5cf6;--green:#34d399}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:radial-gradient(1200px 600px at 80% -10%,#1a1f4d 0%,transparent 60%),radial-gradient(900px 500px at -10% 30%,#06323f 0%,transparent 55%),var(--bg);color:var(--text);font:400 16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1140px;margin:auto;padding:0 20px}
+section{padding:84px 0}
+.sub{color:var(--mute);max-width:56ch}
+h2{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:12px}
+.center{text-align:center}.center .sub{margin:auto}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(6,10,20,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font:800 1.2rem Sora}
+.brand img{width:38px;height:38px;border-radius:10px}
+.brand small{display:block;font:500 .68rem Inter;color:var(--mute);letter-spacing:.04em}
+nav{display:flex;gap:26px;font-size:.92rem;color:var(--mute)}
+nav a:hover{color:var(--cyan)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);width:44px;height:44px;border-radius:12px;font-size:1.3rem;cursor:pointer}
+#drawer{display:none;flex-direction:column;gap:4px;padding:10px 20px 18px;border-top:1px solid var(--line)}
+#drawer.open{display:flex}
+#drawer a{padding:12px 6px;border-bottom:1px solid var(--line)}
+
+/* 3D buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:14px;border:0;font:600 .95rem Inter;cursor:pointer;transition:transform .15s,box-shadow .15s;color:#04130d;background:linear-gradient(180deg,#5eead4,#34d399);box-shadow:0 6px 0 #14825f,0 16px 24px rgba(52,211,153,.28)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 #14825f,0 20px 28px rgba(52,211,153,.35)}
+.btn:active{transform:translateY(5px);box-shadow:0 1px 0 #14825f,0 4px 8px rgba(52,211,153,.3)}
+.btn.alt{color:var(--text);background:linear-gradient(180deg,#1b2745,#121b32);box-shadow:0 6px 0 #070b16,0 14px 24px rgba(0,0,0,.45);border:1px solid #2b3a5f}
+.btn.alt:hover{box-shadow:0 8px 0 #070b16,0 18px 28px rgba(0,0,0,.5)}
+.btn.alt:active{box-shadow:0 1px 0 #070b16}
+.btn.sm{min-height:42px;padding:0 16px;font-size:.85rem}
+
+/* hero */
+.hero{padding:132px 0 70px}
+.hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+h1{font-size:clamp(2.1rem,5.4vw,3.9rem);font-weight:800;letter-spacing:-.02em}
+h1 em{font-style:normal;background:linear-gradient(120deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{margin:20px 0 28px;font-size:1.08rem}
+.cta{display:flex;gap:16px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;margin-top:38px;color:var(--mute);font-size:.88rem;flex-wrap:wrap}
+.facts b{display:block;color:var(--text);font:800 1.3rem Sora}
+
+/* 3D scene */
+.scene{perspective:1100px;position:relative;padding:20px 0 40px}
+.stack{position:relative;transform-style:preserve-3d;transition:transform .12s ease-out;transform:rotateY(-14deg) rotateX(8deg)}
+.screen{position:relative;border-radius:20px;background:var(--panel);border:1px solid #2b3a5f;padding:10px;box-shadow:0 40px 70px rgba(0,0,0,.6),0 0 60px rgba(34,211,238,.12);transform:translateZ(0)}
+.screen video,.screen img.poster{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#000}
+.ctrls{position:absolute;right:20px;bottom:20px;display:flex;gap:8px}
+.ctrls button{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.65);color:#fff;font:600 .78rem Inter;cursor:pointer;backdrop-filter:blur(6px)}
+.chip3d{position:absolute;padding:10px 16px;border-radius:14px;background:linear-gradient(160deg,#1c2a4d,#101a33);border:1px solid #33467a;font:600 .82rem Inter;box-shadow:0 24px 40px rgba(0,0,0,.55);white-space:nowrap}
+.chip3d.a{left:-22px;bottom:-6px;transform:translateZ(90px);color:var(--cyan)}
+.chip3d.b{right:-14px;top:-14px;transform:translateZ(120px);color:#c4b5fd}
+.chip3d span{color:var(--green)}
+.float{animation:fl 6s ease-in-out infinite}
+.chip3d.b.float{animation-delay:-3s}
+@keyframes fl{50%{translate:0 -10px}}
+
+/* 3D tilt cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px;perspective:1000px}
+.card{position:relative;transform-style:preserve-3d;background:linear-gradient(160deg,#121c36,#0a1020);border:1px solid var(--line);border-radius:22px;padding:30px 26px;display:flex;flex-direction:column;transition:transform .15s ease-out,border-color .2s,box-shadow .2s;box-shadow:0 18px 40px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.06)}
+.card:hover{border-color:rgba(34,211,238,.5);box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 40px rgba(34,211,238,.1)}
+.card>*{transform:translateZ(26px)}
+.ico{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;margin-bottom:18px;background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:0 10px 0 rgba(0,0,0,.35),0 16px 26px var(--sh);transform:translateZ(50px)}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{color:var(--mute);font-size:.93rem}
+.card ul{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:8px;font-size:.9rem;flex:1}
+.card li::before{content:"✓";color:var(--green);margin-right:8px;font-weight:700}
+.tag{position:absolute;top:-12px;right:20px;background:linear-gradient(90deg,var(--violet),#6366f1);padding:3px 12px;border-radius:99px;font:600 .72rem Inter;transform:translateZ(60px)}
+
+/* demo */
+.demo{background:linear-gradient(180deg,transparent,rgba(99,102,241,.07),transparent)}
+.demo .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center}
+.demo ul{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:10px;color:var(--mute)}
+.demo li::before{content:"●";color:var(--cyan);margin-right:10px;font-size:.6rem;vertical-align:middle}
+.tilt{perspective:1000px}
+.tilt .screen{transition:transform .15s ease-out}
+
+/* estimator */
+.est{max-width:860px;margin:44px auto 0;background:linear-gradient(160deg,#121c36,#0a1020);border:1px solid var(--line);border-radius:26px;padding:30px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.est h4{font:600 .95rem Inter;color:var(--mute);margin:0 0 12px}
+.opts{display:grid;gap:12px;grid-template-columns:repeat(3,1fr);margin-bottom:26px}
+.opts.two{grid-template-columns:repeat(2,1fr)}
+.opt{display:block;position:relative;background:#0b1224;border:1px solid var(--line);border-radius:16px;padding:16px;cursor:pointer;text-align:left;color:var(--text);font:inherit;transition:transform .15s,border-color .15s,box-shadow .15s}
+.opt:hover{transform:translateY(-3px)}
+.opt.on,.opt:has(input:checked){border-color:var(--cyan);background:#0d1d33;box-shadow:0 8px 0 #0a3a48,0 14px 24px rgba(34,211,238,.15)}
+.opt input{position:absolute;opacity:0}
+.opt b{display:block}.opt small{color:var(--mute)}.opt .pr{float:right;color:var(--cyan);font:600 .85rem Sora}
+.total{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px;border-radius:18px;background:#070d1c;border:1px solid #1e4a58}
+.total strong{font:800 2rem Sora;display:block}
+.total span{color:var(--mute);font-size:.88rem}
+
+/* about + form */
+.about .grid{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}
+.id{background:linear-gradient(160deg,#121c36,#0a1020);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.id .top{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+.id img{width:72px;height:72px;border-radius:18px;background:#fff}
+.row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:.92rem;color:var(--mute)}
+.row b{color:var(--text);font-weight:600}
+.pill{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-top:22px}
+.pill div{background:#0b1224;border:1px solid var(--line);border-radius:16px;padding:16px;font-size:.88rem;color:var(--mute)}
+.pill b{display:block;color:var(--text);margin-bottom:4px}
+form{max-width:760px;margin:40px auto 0;background:linear-gradient(160deg,#121c36,#0a1020);border:1px solid var(--line);border-radius:26px;padding:30px;display:grid;gap:16px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:.85rem;color:var(--mute);margin-bottom:6px}
+input[type=text],input[type=tel],select,textarea{width:100%;background:#0b1224;border:1px solid var(--line);border-radius:12px;padding:13px 14px;color:var(--text);font:inherit}
+input:focus,select:focus,textarea:focus{border-color:var(--cyan);outline:none}
+#status{display:none;padding:12px 14px;border-radius:12px;font-size:.9rem}
+#status.ok{display:block;background:rgba(52,211,153,.14);color:#6ee7b7}
+#status.err{display:block;background:rgba(244,63,94,.14);color:#fda4af}
+footer{border-top:1px solid var(--line);padding:34px 0 calc(34px + 70px);color:var(--mute);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.dock{display:none}
+
+@media(max-width:900px){
+ nav,.hdr-cta{display:none}.menu{display:block}
+ .hero .grid,.demo .grid,.about .grid{grid-template-columns:1fr}
+ .cards{grid-template-columns:1fr}
+ .opts,.opts.two,.two-col,.pill{grid-template-columns:1fr}
+ section{padding:60px 0}.hero{padding-top:110px}
+ .stack{transform:rotateY(-6deg) rotateX(4deg)}
+ .chip3d.a{left:6px}.chip3d.b{right:6px}
+ .dock{display:flex;gap:10px;position:fixed;inset:auto 0 0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(6,10,20,.95);border-top:1px solid var(--line)}
+ .dock a{flex:1}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.stack,.card,.tilt .screen{transform:none!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Dhanvista","description":"Website development, custom software and mobile app development by Abhishek Kumar in New Delhi, India.","image":"assets/hero-poster.jpg","logo":"assets/logo-large.png","telephone":"+919555613854","founder":{"@type":"Person","name":"Abhishek Kumar"},"address":{"@type":"PostalAddress","addressLocality":"New Delhi","addressCountry":"IN"},"areaServed":["Delhi","Gurugram","Noida","India"],"priceRange":"₹₹","knowsAbout":["Website development","Custom software development","Android app development","iOS app development","Business automation"]}
+</script>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <div class="bar">
+   <a class="brand" href="#top"><img src="assets/logo.png" alt="Dhanvista logo" width="38" height="38"><span>Dhanvista<small>by Abhishek Kumar</small></span></a>
+   <nav aria-label="Main">
+    <a href="#services">Services</a><a href="#demo">Demo</a><a href="#estimate">Cost estimate</a><a href="#about">About</a><a href="#contact">Contact</a>
+   </nav>
+   <a class="btn sm hdr-cta" href="https://wa.me/919555613854?text=Hi%20Abhishek%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp</a>
+   <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">☰</button>
+  </div>
+ </div>
+ <div id="drawer">
+  <a href="#services">Services</a><a href="#demo">Demo</a><a href="#estimate">Cost estimate</a><a href="#about">About</a><a href="#contact">Contact</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap grid">
+  <div>
+   <h1>Websites, software and apps that <em>grow your business.</em></h1>
+   <p class="sub">I'm Abhishek Kumar. Dhanvista builds fast websites, custom business software and Android/iOS apps. You talk to the person who writes the code.</p>
+   <div class="cta">
+    <a class="btn" href="https://wa.me/919555613854?text=Hi%20Abhishek%2C%20I%27m%20interested%20in%20a%20project%20with%20Dhanvista." target="_blank" rel="noopener">Chat on WhatsApp</a>
+    <a class="btn alt" href="#estimate">Get a cost estimate</a>
+   </div>
+   <div class="facts"><div><b>100%</b>custom code</div><div><b>Direct</b>phone support</div><div><b>Delhi</b>based</div></div>
+  </div>
+  <div class="scene" id="heroScene">
+   <div class="stack" id="heroStack">
+    <div class="screen">
+     <video id="v1" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg" aria-label="Dhanvista overview video"><source src="assets/hero-video.mp4" type="video/mp4"></video>
+     <div class="ctrls"><button id="v1mute" type="button">Sound on</button><button id="v1play" type="button">Pause</button></div>
+    </div>
+    <div class="chip3d a float"><span>●</span> Fast, mobile-first sites</div>
+    <div class="chip3d b float">Android + iOS apps</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <div class="center"><h2>What I build for you</h2><p class="sub">Pick one service or combine them. Each project starts with a free call to understand your goal.</p></div>
+  <div class="cards">
+   <article class="card" data-tilt>
+    <div class="ico" style="--c1:#06b6d4;--c2:#0e7490;--sh:rgba(6,182,212,.4)">🌐</div>
+    <h3>Website development</h3>
+    <p>Business sites, landing pages and online stores that load fast and look right on every screen.</p>
+    <ul><li>Works on phone and PC</li><li>React, Next.js, Tailwind, Node</li><li>SEO-ready pages</li></ul>
+    <a class="btn alt sm" href="https://wa.me/919555613854?text=Hi%20Abhishek%2C%20I%27m%20interested%20in%20Website%20Development." target="_blank" rel="noopener">Discuss a website</a>
+   </article>
+   <article class="card" data-tilt>
+    <span class="tag">Most popular</span>
+    <div class="ico" style="--c1:#818cf8;--c2:#4338ca;--sh:rgba(99,102,241,.45)">⚙️</div>
+    <h3>Custom software</h3>
+    <p>Replace manual work with billing tools, ERP, CRM, admin panels and automation scripts.</p>
+    <ul><li>Workflow automation</li><li>Accounting and invoice matching</li><li>Secure databases and APIs</li></ul>
+    <a class="btn alt sm" href="https://wa.me/919555613854?text=Hi%20Abhishek%2C%20I%27m%20interested%20in%20Custom%20Software." target="_blank" rel="noopener">Discuss software</a>
+   </article>
+   <article class="card" data-tilt>
+    <div class="ico" style="--c1:#a78bfa;--c2:#6d28d9;--sh:rgba(139,92,246,.45)">📱</div>
+    <h3>Mobile apps</h3>
+    <p>One codebase for Android and iOS, with notifications, payments, camera and GPS.</p>
+    <ul><li>Flutter and React Native</li><li>Play Store and App Store publishing</li><li>Payments and push notifications</li></ul>
+    <a class="btn alt sm" href="https://wa.me/919555613854?text=Hi%20Abhishek%2C%20I%27m%20interested%20in%20Mobile%20App%20Development." target="_blank" rel="noopener">Discuss an app</a>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="demo" class="demo">
+ <div class="wrap grid">
+  <div class="tilt" data-tilt-soft>
+   <div class="screen">
+    <video id="v2" muted loop playsinline preload="none" poster="assets/demo-poster.jpg" aria-label="Software walkthrough video"><source src="assets/demo-video.mp4" type="video/mp4"></video>
+    <div class="ctrls"><button id="v2mute" type="button">Sound on</button><button id="v2play" type="button">Play</button></div>
+   </div>
+  </div>
+  <div>
+   <h2>See a real app and dashboard working together</h2>
+   <p class="sub">This walkthrough shows how a customer app and an admin dashboard stay in sync.</p>
+   <ul><li>Changes appear in the app and dashboard instantly</li><li>Separate logins for admins and customers</li><li>You review the plan with me before coding starts</li></ul>
+   <a class="btn" href="https://wa.me/919555613854?text=Hi%20Abhishek%2C%20I%20watched%20the%20demo%20and%20want%20a%20similar%20system." target="_blank" rel="noopener">I want a system like this</a>
+  </div>
+ </div>
+</section>
+
+<section id="estimate">
+ <div class="wrap">
+  <div class="center"><h2>Estimate your budget and timeline</h2><p class="sub">Choose a service and add-ons. The numbers are a starting estimate; the final quote depends on your requirements.</p></div>
+  <div class="est">
+   <h4>1. Choose a service</h4>
+   <div class="opts" id="svc">
+    <button type="button" class="opt on" data-name="Website" data-cost="14999" data-days="7"><span class="pr">₹14,999</span><b>Website</b><small>Business site or landing page</small></button>
+    <button type="button" class="opt" data-name="Custom software" data-cost="24999" data-days="14"><span class="pr">₹24,999</span><b>Custom software</b><small>Automation, ERP, admin panel</small></button>
+    <button type="button" class="opt" data-name="Mobile app" data-cost="34999" data-days="20"><span class="pr">₹34,999</span><b>Mobile app</b><small>Android and iOS</small></button>
+   </div>
+   <h4>2. Add extras</h4>
+   <div class="opts two" id="addons">
+    <label class="opt"><input type="checkbox" value="Payment gateway" data-cost="4000" data-days="2"><b>Payment gateway</b><small>Razorpay or Stripe · +₹4,000 · +2 days</small></label>
+    <label class="opt"><input type="checkbox" value="Client login and dashboard" data-cost="6000" data-days="3"><b>Client login and dashboard</b><small>+₹6,000 · +3 days</small></label>
+    <label class="opt"><input type="checkbox" value="WhatsApp and email alerts" data-cost="3500" data-days="2"><b>WhatsApp and email alerts</b><small>+₹3,500 · +2 days</small></label>
+    <label class="opt"><input type="checkbox" value="1 year maintenance" data-cost="8000" data-days="0"><b>1 year maintenance</b><small>+₹8,000 · bug fixes and updates</small></label>
+   </div>
+   <div class="total">
+    <div><span>Estimated cost</span><strong id="price">₹14,999</strong><span id="days">About 7 working days</span></div>
+    <button class="btn" id="sendQuote" type="button">Send this estimate on WhatsApp</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="about" class="about">
+ <div class="wrap grid">
+  <div class="id" data-tilt-soft>
+   <div class="top"><img src="assets/logo-large.png" alt="Dhanvista emblem" width="72" height="72" loading="lazy"><div><h3>Abhishek Kumar</h3><span style="color:var(--cyan);font-size:.9rem">Lead developer, Dhanvista</span></div></div>
+   <div class="row"><span>Phone</span><b><a href="tel:+919555613854">+91 9555613854</a></b></div>
+   <div class="row"><span>WhatsApp</span><b><a href="https://wa.me/919555613854" target="_blank" rel="noopener">Message anytime</a></b></div>
+   <div class="row"><span>Location</span><b>New Delhi, India</b></div>
+  </div>
+  <div>
+   <h2>One person to talk to, from idea to launch</h2>
+   <p class="sub">You speak directly with Abhishek, with no sales middlemen. Every page and every line of code is written for speed and reliability.</p>
+   <div class="pill"><div><b>Modern tools</b>Next.js, React, Node.js, Python, Flutter, Tailwind.</div><div><b>Support after launch</b>Bug fixes, domain setup, cloud hosting and updates.</div></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <div class="center"><h2>Tell me about your project</h2><p class="sub">Fill in the form and it opens WhatsApp with your message ready to send. Or call +91 9555613854.</p></div>
+  <form id="form" novalidate>
+   <div class="two-col">
+    <div><label for="n">Your name</label><input type="text" id="n" autocomplete="name" placeholder="Aman Sharma" required></div>
+    <div><label for="p">Phone or WhatsApp</label><input type="tel" id="p" autocomplete="tel" inputmode="tel" placeholder="9876543210" required></div>
+   </div>
+   <div><label for="s">Service needed</label><select id="s"><option>Website development</option><option>Custom software and automation</option><option>Mobile app (Android / iOS)</option><option>Complete business package</option></select></div>
+   <div><label for="d">Project details</label><textarea id="d" rows="4" placeholder="What do you want to build?" required></textarea></div>
+   <div id="status" role="status"></div>
+   <button class="btn" type="submit">Send on WhatsApp</button>
+  </form>
+ </div>
+</section>
+</main>
+
+<div class="dock"><a class="btn alt sm" href="tel:+919555613854">Call now</a><a class="btn sm" href="https://wa.me/919555613854?text=Hi%20Abhishek%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp</a></div>
+
+<footer><div class="wrap"><p style="flex-basis:100%;font-size:.8rem">Website development, software development and mobile app development services in Delhi, Gurugram, Noida and across India: custom websites, ERP and billing software, Android and iOS apps, payment gateway and WhatsApp automation.</p><span>Dhanvista · by Abhishek Kumar · +91 9555613854</span><span>&copy; <span id="yr"></span> Dhanvista. All rights reserved.</span></div></footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),WA="919555613854";
+$('#yr').textContent=new Date().getFullYear();
+
+// mobile menu
+const mb=$('#menuBtn'),dr=$('#drawer');
+mb.onclick=()=>{const o=dr.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕':'☰'};
+$$('#drawer a').forEach(a=>a.onclick=()=>{dr.classList.remove('open');mb.textContent='☰'});
+
+// video controls
+function bind(v,pl,mu,playLbl,pauseLbl){
+ v=$(v);pl=$(pl);mu=$(mu);
+ pl.onclick=()=>{v.paused?v.play():v.pause()};
+ v.onplay=()=>pl.textContent=pauseLbl; v.onpause=()=>pl.textContent=playLbl;
+ mu.onclick=()=>{v.muted=!v.muted;mu.textContent=v.muted?'Sound on':'Sound off'};
+ v.onerror=()=>{pl.disabled=mu.disabled=true};
+}
+bind('#v1','#v1play','#v1mute','Play','Pause');
+bind('#v2','#v2play','#v2mute','Play','Pause');
+$('#v2').preload='metadata';
+
+// 3D tilt (skipped for touch screens and reduced motion)
+const fine=matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(fine){
+ const tilt=(el,max,base='')=>{
+  el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`${base}rotateY(${x*max}deg) rotateX(${-y*max}deg)`});
+  el.addEventListener('mouseleave',()=>el.style.transform=base);
+ };
+ $$('[data-tilt]').forEach(c=>tilt(c,14));
+ $$('[data-tilt-soft]').forEach(c=>tilt(c,8));
+ const sc=$('#heroScene'),st=$('#heroStack');
+ sc.addEventListener('mousemove',e=>{const r=sc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;st.style.transform=`rotateY(${-14+x*18}deg) rotateX(${8-y*14}deg)`});
+ sc.addEventListener('mouseleave',()=>st.style.transform='');
+}
+
+// estimator
+let base={name:'Website',cost:14999,days:7};
+const inr=n=>'₹'+n.toLocaleString('en-IN');
+function calc(){
+ let cost=base.cost,days=base.days,ex=[];
+ $$('#addons input:checked').forEach(i=>{cost+=+i.dataset.cost;days+=+i.dataset.days;ex.push(i.value)});
+ $('#price').textContent=inr(cost);$('#days').textContent='About '+days+' working days';
+ return{cost,days,ex};
+}
+$$('#svc .opt').forEach(b=>b.onclick=()=>{
+ $$('#svc .opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ base={name:b.dataset.name,cost:+b.dataset.cost,days:+b.dataset.days};calc();
+});
+$$('#addons input').forEach(i=>i.onchange=calc);
+$('#sendQuote').onclick=()=>{
+ const{cost,days,ex}=calc();
+ const m=`Hello Abhishek! I used the Dhanvista estimator:\n\n*Service:* ${base.name}\n*Extras:* ${ex.join(', ')||'None'}\n*Estimated cost:* ${inr(cost)}\n*Estimated time:* about ${days} working days\n\nI'd like to discuss this project.`;
+ window.open(`https://wa.me/${WA}?text=${encodeURIComponent(m)}`,'_blank','noopener');
+};
+
+// contact form
+$('#form').addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=$('#n').value.trim(),p=$('#p').value.trim(),d=$('#d').value.trim(),s=$('#s').value,st=$('#status');
+ if(!n||!d||!/^[+\d\s-]{8,15}$/.test(p)){st.className='err';st.textContent='Please enter your name, a valid phone number and your project details.';return}
+ const m=`Hello Abhishek! New inquiry from the Dhanvista website:\n\n*Name:* ${n}\n*Phone:* ${p}\n*Service:* ${s}\n*Details:* ${d}`;
+ st.className='ok';st.textContent='Opening WhatsApp. Press Send there to deliver your message.';
+ window.open(`https://wa.me/${WA}?text=${encodeURIComponent(m)}`,'_blank','noopener');
+});
+</script>
+</body>
+</html>
