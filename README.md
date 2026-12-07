@@ -1,4 +1,4 @@
-# Dhanvista website (DhanviRetails)
+# Dhanvista website
 
 Multi-page, bright-theme static site for GitHub Pages.
 

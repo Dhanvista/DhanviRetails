@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dhanvista.github.io/DhanviRetails/sitemap.xml
+Sitemap: https://dhanvista.github.io/sitemap.xml
