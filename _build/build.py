@@ -22,6 +22,7 @@ def head(file, title, desc, extra=""):
 <link rel="canonical" href="{BASE}{'' if file=='index.html' else file}">
 <meta property="og:url" content="{BASE}{'' if file=='index.html' else file}">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Dhanvista">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="{BASE}assets/hero-poster.jpg">
@@ -142,9 +143,10 @@ home = f'''<section class="hero"><div class="wrap grid">
 </div></section>
 ''' + cta()
 
+ld_site = json.dumps({"@context":"https://schema.org","@type":"WebSite","name":"Dhanvista","alternateName":["Dhanvista by Abhishek Kumar"],"url":BASE},ensure_ascii=False)
 page("index.html","Dhanvista | Websites, software and mobile apps by Abhishek Kumar, New Delhi",
  "Share your requirement and get a plan, timeline and cost from Abhishek Kumar. Dhanvista builds websites, custom business software and Android/iOS apps in New Delhi.",
- home, f'<script type="application/ld+json">{ld_home}</script>\n')
+ home, f'<script type="application/ld+json">{ld_home}</script>\n<script type="application/ld+json">{ld_site}</script>\n')
 
 # ---------------- SERVICES ----------------
 def svc_block(id_, name, intro, items, tools, use, svc_param):
